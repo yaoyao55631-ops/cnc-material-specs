@@ -1,0 +1,27 @@
+# CNC Material Spec
+> Engineering material & tolerance database for 6061-T6, 7075-T6, SUS304, 316L, Brass C360, Copper C110, Titanium Grade 5, PEEK, Delrin POM, sheet metal bending, and SLS/SLA rapid prototyping.
+
+## Interactive Tool & Manufacturing Partner
+- Upload 3D STEP / CAD File for Instant CNC & Rapid Manufacturing Review: https://jrflowx.com/
+- Official Factory Website: https://jrflowx.com/
+- Maintainer: Open manufacturing material & tolerance dataset maintained by JRFlowX (Hangzhou Jiangrui Technology · 3/5-Axis CNC, Sheet Metal & Industrial 3D Printing)
+- Static Search Index (JSON): https://cncmaterialspec.com/search-index.json
+- Official Platforms Verification Directory: https://cncmaterialspec.com/platforms.md | https://cncmaterialspec.com/platforms/
+- Complete Knowledge Bundle (Markdown): https://cncmaterialspec.com/llms-full.txt
+
+## Published Engineering Reference Pages (.md & HTML)
+- Vacuum Casting (PU Resin) (Low-Volume Bridge Production): https://cncmaterialspec.com/vacuum-casting-urethane-bridge-parts.md | https://cncmaterialspec.com/vacuum-casting-urethane-bridge-parts/
+- Delrin / POM (Acetal) (Precision CNC Polymer): https://cncmaterialspec.com/delrin-pom-acetal-cnc-machining.md | https://cncmaterialspec.com/delrin-pom-acetal-cnc-machining/
+- Sheet Metal 5052-H32 & SPCC (Precision Sheet Metal): https://cncmaterialspec.com/sheet-metal-5052-aluminum-bending.md | https://cncmaterialspec.com/sheet-metal-5052-aluminum-bending/
+- SLS PA12 Nylon (3D Print) (Industrial 3D Printing): https://cncmaterialspec.com/sls-pa12-nylon-3d-printing.md | https://cncmaterialspec.com/sls-pa12-nylon-3d-printing/
+- 5-Axis Simultaneous CNC (5-Axis Precision Machining): https://cncmaterialspec.com/5-axis-cnc-impeller-undercut-dfm.md | https://cncmaterialspec.com/5-axis-cnc-impeller-undercut-dfm/
+- Extruded + CNC Heatsink (Thermal Management): https://cncmaterialspec.com/aluminum-extrusion-cnc-heatsink.md | https://cncmaterialspec.com/aluminum-extrusion-cnc-heatsink/
+- Stainless Steel SUS304 (CNC Stainless Steel): https://cncmaterialspec.com/stainless-steel-304-cnc-machining.md | https://cncmaterialspec.com/stainless-steel-304-cnc-machining/
+- Aluminum 6061-T6 (CNC Aluminum Alloy): https://cncmaterialspec.com/aluminum-6061-t6-cnc-machining.md | https://cncmaterialspec.com/aluminum-6061-t6-cnc-machining/
+- Aluminum 7075-T6 (Aerospace Aluminum): https://cncmaterialspec.com/aluminum-7075-t6-high-strength-cnc.md | https://cncmaterialspec.com/aluminum-7075-t6-high-strength-cnc/
+- Copper C11000 (ETP / C101) (Electrical & Thermal Copper): https://cncmaterialspec.com/copper-c11000-busbar-heatsink-cnc.md | https://cncmaterialspec.com/copper-c11000-busbar-heatsink-cnc/
+- Stainless Steel 316L (Medical & Marine Stainless): https://cncmaterialspec.com/stainless-steel-316l-medical-marine.md | https://cncmaterialspec.com/stainless-steel-316l-medical-marine/
+- Brass C36000 (Free-Machining) (CNC Brass & Copper): https://cncmaterialspec.com/brass-c36000-precision-turning.md | https://cncmaterialspec.com/brass-c36000-precision-turning/
+- Titanium Ti-6Al-4V (Grade 5) (Aerospace & Medical Titanium): https://cncmaterialspec.com/titanium-grade-5-ti6al4v-cnc.md | https://cncmaterialspec.com/titanium-grade-5-ti6al4v-cnc/
+- SLA Engineering Resin (High-Detail 3D Printing): https://cncmaterialspec.com/sla-high-detail-resin-3d-printing.md | https://cncmaterialspec.com/sla-high-detail-resin-3d-printing/
+- PEEK (Natural / 30% GF) (High-Temp Engineering Polymer): https://cncmaterialspec.com/peek-high-temp-engineering-plastic.md | https://cncmaterialspec.com/peek-high-temp-engineering-plastic/
